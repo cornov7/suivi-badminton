@@ -1,12 +1,12 @@
 {
- "startedAt": "2026-12-12T19:29:31+01:00",
+ "startedAt": "2026-12-13T18:57:57+01:00",
  "interclub": {
   "leagues": 13,
   "draws": 78,
   "groups": 72,
   "teams": 549,
   "matches": 3752,
-  "played": 1732,
+  "played": 1746,
   "rule_validated": 69,
   "table_mismatch": [
    "BVRZ-J"
@@ -23,7 +23,7 @@
    "pack-06",
    "pack-07"
   ],
-  "updatedAt": "2026-12-12T19:29:31+01:00"
+  "updatedAt": "2026-12-13T18:57:57+01:00"
  },
  "tournaments": {
   "items": 164,
@@ -36,8 +36,8 @@
   "no_location": 0,
   "no_category": 5,
   "ok": true,
-  "updatedAt": "2026-12-12T19:29:31+01:00"
+  "updatedAt": "2026-12-13T18:57:57+01:00"
  },
- "finishedAt": "2026-12-12T19:37:14+01:00",
+ "finishedAt": "2026-12-13T19:04:35+01:00",
  "ok": true
 }
