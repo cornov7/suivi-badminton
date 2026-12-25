@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-24T11:37:10+01:00",
+ "startedAt": "2026-12-25T11:45:15+01:00",
  "interclub": {
   "leagues": 13,
   "draws": 78,
@@ -23,7 +23,7 @@
    "pack-06",
    "pack-07"
   ],
-  "updatedAt": "2026-12-24T11:37:10+01:00"
+  "updatedAt": "2026-12-25T11:45:15+01:00"
  },
  "tournaments": {
   "items": 167,
@@ -36,8 +36,8 @@
   "no_location": 0,
   "no_category": 5,
   "ok": true,
-  "updatedAt": "2026-12-24T11:37:10+01:00"
+  "updatedAt": "2026-12-25T11:45:15+01:00"
  },
- "finishedAt": "2026-12-24T11:43:28+01:00",
+ "finishedAt": "2026-12-25T11:52:20+01:00",
  "ok": true
 }
