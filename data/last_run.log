@@ -1,5 +1,5 @@
 {
- "startedAt": "2027-01-01T12:21:18+01:00",
+ "startedAt": "2027-01-02T11:33:44+01:00",
  "interclub": {
   "leagues": 13,
   "draws": 78,
@@ -23,7 +23,7 @@
    "pack-06",
    "pack-07"
   ],
-  "updatedAt": "2027-01-01T12:21:18+01:00"
+  "updatedAt": "2027-01-02T11:33:44+01:00"
  },
  "tournaments": {
   "items": 167,
@@ -36,8 +36,8 @@
   "no_location": 0,
   "no_category": 5,
   "ok": true,
-  "updatedAt": "2027-01-01T12:21:18+01:00"
+  "updatedAt": "2027-01-02T11:33:44+01:00"
  },
- "finishedAt": "2027-01-01T12:27:55+01:00",
+ "finishedAt": "2027-01-02T11:40:30+01:00",
  "ok": true
 }
